@@ -1,27 +1,147 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aishvi Jariwala | Portfolio</title>
+  <meta name="description" content="Aishvi Jariwala — astrophysics undergraduate at Georgia Tech. Research in computational orbital dynamics, acoustic instrumentation, and scientific data analysis.">
+  <title>Aishvi Jariwala | Astrophysics & Computational Physics</title>
+  <style>
+    :root { --navy:#0b1730; --navy2:#122647; --blue:#3e7cc4; --sky:#dceafa; --bg:#f7f9fc; --ink:#18253a; --muted:#52647b; --line:#dfe7f0; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    a { color:inherit; }
+    .container { max-width:1080px; margin:auto; padding:0 28px; }
+    header { background:var(--navy); color:#fff; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:22px; padding:26px 0; border-bottom:1px solid #ffffff24; }
+    .brand { font-size:1.05rem; font-weight:750; text-decoration:none; letter-spacing:.01em; }
+    .nav-links { display:flex; gap:26px; flex-wrap:wrap; }
+    .nav-links a { text-decoration:none; color:#dce8f6; font-size:.91rem; }
+    .nav-links a:hover, .contact-links a:hover { color:#8fc6ff; }
+    .hero { padding:95px 0 106px; max-width:780px; }
+    .eyebrow { color:#9fc8f3; font-size:.84rem; text-transform:uppercase; letter-spacing:.18em; font-weight:700; }
+    h1 { font-size:clamp(2.6rem,6vw,4.75rem); line-height:1.08; margin:17px 0 12px; letter-spacing:-.05em; }
+    .hero h2 { font-size:clamp(1.1rem,2.5vw,1.42rem); font-weight:450; color:#a8c9eb; margin:0 0 26px; }
+    .hero p { font-size:1.1rem; color:#d7e0ee; max-width:690px; margin:0; }
+    .buttons { display:flex; gap:12px; flex-wrap:wrap; margin-top:34px; }
+    .button { display:inline-block; text-decoration:none; font-weight:650; font-size:.92rem; padding:12px 20px; border-radius:8px; border:1px solid #ffffff63; transition:transform .15s,background .15s; }
+    .button:hover { transform:translateY(-2px); }
+    .button.primary { background:#d5eaff; border-color:#d5eaff; color:#0b2448; }
+    .button.secondary { color:#fff; }
+    main section { padding:75px 0 0; }
+    .section-head { max-width:730px; margin-bottom:28px; }
+    .section-head h2 { font-size:1.8rem; letter-spacing:-.035em; margin:0 0 12px; color:#112746; }
+    .section-head p { color:var(--muted); margin:0; }
+    .cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+    .card { background:white; border:1px solid var(--line); border-radius:13px; padding:28px; box-shadow:0 6px 22px #152d4710; }
+    .card .tag { font-size:.76rem; font-weight:700; text-transform:uppercase; letter-spacing:.12em; color:#326eac; }
+    .card h3 { font-size:1.22rem; line-height:1.35; letter-spacing:-.02em; margin:12px 0; }
+    .card p { color:var(--muted); font-size:.95rem; margin:0 0 20px; }
+    .tools { font-size:.82rem; color:#355a7e; font-weight:600; }
+    .card.future { background:#edf3fa; border-style:dashed; }
+    .about { display:grid; grid-template-columns:1fr 1fr; gap:38px; padding:38px; background:white; border:1px solid var(--line); border-radius:13px; }
+    .about p { color:var(--muted); margin-top:0; }
+    .about h3 { margin:0 0 10px; font-size:1.04rem; }
+    .skills { display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:0; list-style:none; }
+    .skills li { padding:6px 10px; background:#eef4fb; color:#25496f; border-radius:6px; font-size:.8rem; }
+    .contact { background:var(--navy); color:white; margin-top:80px; padding:52px 0; }
+    .contact h2 { margin:0 0 10px; font-size:1.65rem; }
+    .contact p { color:#c3d4e8; max-width:660px; }
+    .contact-links { display:flex; gap:20px; flex-wrap:wrap; }
+    .contact-links a { color:#e0efff; text-underline-offset:4px; }
+    footer { border-top:1px solid #ffffff2c; margin-top:38px; padding-top:18px; color:#9bb3ce; font-size:.85rem; }
+    @media (max-width:700px) { .container{padding:0 20px;} nav{align-items:flex-start;flex-direction:column;gap:12px;} .nav-links{gap:16px;} .hero{padding:65px 0 74px;} main section{padding-top:55px;} .cards,.about{grid-template-columns:1fr;} .about{padding:26px;} }
+  </style>
 </head>
 <body>
-  <h1>Aishvi Jariwala</h1>
-  <h2>Astrophysics | Computational Physics</h2>
+  <header>
+    <div class="container">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#top">Aishvi Jariwala</a>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <div class="hero" id="top">
+        <div class="eyebrow">Georgia Institute of Technology · Astrophysics</div>
+        <h1>Aishvi Jariwala</h1>
+        <h2>Computational Physics · Space & Earth Sciences</h2>
+        <p>I'm an astrophysics undergraduate interested in how numerical modeling, scientific computing, and experimental instrumentation can help us understand physical systems and develop technologies for space and Earth science.</p>
+        <div class="buttons">
+          <a class="button primary" href="#projects">Explore my projects</a>
+          <a class="button secondary" href="https://github.com/aishvi-jariwala" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+        </div>
+      </div>
+    </div>
+  </header>
 
-  <p>
-    I'm an Astrophysics undergraduate at Georgia Tech
-    interested in computational physics, space science,
-    and engineering.
-  </p>
+  <main class="container">
+    <section id="projects">
+      <div class="section-head">
+        <h2>Research & Projects</h2>
+        <p>A selection of computational and experimental work. Project details and figures will be added as they become ready to share.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="tag">Computational astrophysics</div>
+          <h3>Exoplanet Orbital Dynamics</h3>
+          <p>Developing N-body simulations to investigate the evolution and stability of multi-planet systems, including gravitational interactions and planetary scattering.</p>
+          <div class="tools">Python · REBOUND · Numerical modeling · PACE HPC</div>
+        </article>
+        <article class="card">
+          <div class="tag">Experimental instrumentation</div>
+          <h3>Acoustic Navigation & Orientation Tracking</h3>
+          <p>Developed a transducer-orientation tracking system with IMU sensors, Arduino hardware, and MATLAB-based data processing for underwater acoustic navigation research.</p>
+          <div class="tools">MATLAB · Arduino · IMU sensors · Circuit integration</div>
+        </article>
+        <article class="card">
+          <div class="tag">Planetary science</div>
+          <h3>Atmospheric Biosignatures</h3>
+          <p>Examining atmospheric oxygen and methane as potential biosignatures, including their interpretation and detectability through remote observations.</p>
+          <div class="tools">Planetary atmospheres · Spectroscopy · Literature analysis</div>
+        </article>
+        <article class="card future">
+          <div class="tag">Future work</div>
+          <h3>Flight Dynamics Projects</h3>
+          <p>Space reserved for future flight dynamics or spacecraft simulation work, with technical details and results added after project contributions are completed.</p>
+          <div class="tools">Coming later</div>
+        </article>
+      </div>
+    </section>
 
-  <h2>Research & Projects</h2>
-  <ul>
-    <li>Exoplanet Orbital Dynamics</li>
-    <li>Acoustic Navigation & Instrumentation</li>
-    <li>Planetary Atmospheres & Biosignatures</li>
-  </ul>
+    <section id="about">
+      <div class="section-head">
+        <h2>About Me</h2>
+        <p>My background combines computational research, experimental engineering, and scientific data analysis.</p>
+      </div>
+      <div class="about">
+        <div>
+          <h3>Background</h3>
+          <p>I'm studying Astrophysics at Georgia Tech, with minors in Applications of AI & ML and Astrobiology. I currently research orbital dynamics under Dr. Gongjie Li and have previously worked on acoustic instrumentation and biomedical data analysis.</p>
+          <p>I'm also an undergraduate teaching assistant for EAS 1601, Habitable Planet.</p>
+        </div>
+        <div>
+          <h3>Technical Interests</h3>
+          <ul class="skills">
+            <li>Computational physics</li><li>Orbital dynamics</li><li>Numerical simulation</li><li>Scientific Python</li><li>High-performance computing</li><li>Sensor integration</li><li>Data analysis</li><li>Space & Earth sciences</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="contact" id="contact">
+    <div class="container">
+      <h2>Let's connect</h2>
+      <p>I'm interested in research, engineering, and scientific computing opportunities in space and Earth sciences. Feel free to reach out or explore my work.</p>
+      <div class="contact-links">
+        <a href="https://github.com/aishvi-jariwala" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/aishvijariwala/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+      <footer>© 2026 Aishvi Jariwala · Built with GitHub Pages</footer>
+    </div>
+  </div>
 </body>
 </html>
-      
